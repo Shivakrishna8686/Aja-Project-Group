@@ -1,6 +1,6 @@
-<<<<<<< HEAD
-jntjtnjHey guys this is the space to create our project views
+Hey guys this is the space to create our project views
 =======
 Hello,welcome to my world
+=======
+Aashrith and Upendra write your reports here...
 
->>>>>>> 5913a4731435dd52244112817be5880e10adefde
